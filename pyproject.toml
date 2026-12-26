@@ -1,0 +1,55 @@
+[build-system]
+requires = ["uv_build>=0.8.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "dishka_heavyswag"
+module-root = "src"
+
+[project]
+name = "dishka-heavyswag"
+version = "0.1.0"
+description = "Dishka integration for the heavyswag web framework"
+
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+authors = [
+    {name = "Maksim TTW", email = "maksimtimetowork@gmail.com"},
+]
+
+requires-python = ">=3.12"
+dependencies = [
+    "dishka>=1.10.1",
+    "heavyswag>=0.2.0",
+]
+
+keywords = ["dishka", "heavyswag", "di", "dependency injection"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Framework :: AsyncIO",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/xor0000/dishka_heavyswag"
+Repository = "https://github.com/xor0000/dishka_heavyswag"
+Issues = "https://github.com/xor0000/dishka_heavyswag/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.4.1.post1",
+    "uvicorn>=0.54.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
