@@ -1,8 +1,14 @@
 # dishka-heavyswag
 
 [Dishka](https://github.com/reagento/dishka) integration for
-[heavyswag](https://github.com/xor0000/heavyswag).
+[heavyswag](https://github.com/xor0000/heavyswag). [Pypi page](https://pypi.org/project/dishka-heavyswag/).
 
+
+## Install 
+
+```
+uv add dishka_heavyswag
+```
 
 | Name             | What it is for                                                                         |
 |------------------|----------------------------------------------------------------------------------------|
